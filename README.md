@@ -9,7 +9,7 @@
 ![Node.js](https://img.shields.io/badge/Node.js-Express-339933?logo=node.js)
 ![MongoDB](https://img.shields.io/badge/MongoDB-Mongoose-47A248?logo=mongodb)
 
-**[Live Demo](#)**
+**[Live Demo](https://weatherscape-chi.vercel.app)**
 
 <img src="client/public/icon.png" height="80" alt="WeatherScape Logo">
 
@@ -331,4 +331,4 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 **Project Link**: [https://github.com/SreejitBakshi10/weatherscape](https://github.com/SreejitBakshi10/weatherscape)
 
-**Live Demo**: [#](#)
+**Live Demo**: [https://weatherscape-chi.vercel.app](https://weatherscape-chi.vercel.app)
