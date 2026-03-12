@@ -1,0 +1,142 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Shared gradient animation used by the full-screen weather backdrop. */
+@keyframes panGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-bg {
+  background-size: 200% 200%;
+  animation: panGradient 15s ease infinite;
+}
+
+/* Static star layer shown behind clear night themes. */
+.starry-bg {
+  background-image: 
+    radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 4px),
+    radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 3px),
+    radial-gradient(white, rgba(255,255,255,.1) 2px, transparent 4px);
+  background-size: 550px 550px, 350px 350px, 250px 250px;
+  background-position: 0 0, 40px 60px, 130px 270px;
+}
+
+@keyframes floatCloud {
+  0% {
+    transform: translateX(-15vw);
+    opacity: 0;
+  }
+
+  10% {
+    opacity: 0.6;
+  }
+
+  90% {
+    opacity: 0.6;
+  }
+
+  100% {
+    transform: translateX(100vw);
+    opacity: 0;
+  }
+}
+
+.cloud-1 {
+  animation: floatCloud 25s linear infinite;
+}
+
+.cloud-2 {
+  animation: floatCloud 35s linear infinite 5s;
+}
+
+.cloud-3 {
+  animation: floatCloud 20s linear infinite 12s;
+}
+
+@keyframes fallRain {
+  0% {
+    transform: translateY(-10vh);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+}
+
+.rain-drop {
+  width: 2px;
+  height: 30px;
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.6));
+  animation: fallRain 0.8s linear infinite;
+}
+
+@keyframes fallSnow {
+  0% {
+    transform: translateY(-10vh) translateX(0);
+    opacity: 1;
+  }
+
+  50% {
+    transform: translateY(45vh) translateX(20px);
+  }
+
+  100% {
+    transform: translateY(100vh) translateX(-20px);
+    opacity: 0;
+  }
+}
+
+.snow-flake {
+  width: 8px;
+  height: 8px;
+  background: white;
+  border-radius: 50%;
+  animation: fallSnow 3s linear infinite;
+}
+
+@keyframes lightningFlash {
+
+  0%,
+  95%,
+  98% {
+    background-color: transparent;
+  }
+
+  96%,
+  99% {
+    background-color: rgba(255, 255, 255, 0.5);
+  }
+
+  100% {
+    background-color: transparent;
+  }
+}
+
+.thunder-bg {
+  animation: lightningFlash 7s infinite;
+}
+
+/* Utility used by horizontal forecast strips and timezone dropdowns. */
+@layer utilities {
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
