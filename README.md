@@ -158,7 +158,7 @@ flowchart BT
 ## 1. Clone Repository
 
 ```bash
-git clone [https://github.com/SreejitBakshi10/weatherscape.git](https://github.com/SreejitBakshi10/weatherscape.git)
+git clone https://github.com/SreejitBakshi10/weatherscape.git
 cd weatherscape
 
 ```
